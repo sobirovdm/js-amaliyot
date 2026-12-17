@@ -37,31 +37,47 @@ body {
 }
 
 .rectangle {
-    top: 0;
-    left: 0;
     width: 300px;
     height: 100px;
     background-color: #26de81;
 }
 
 .square {
-    left: 0;
-    bottom: 0;
     width: 160px;
     height: 160px;
     background-color: #4b7bec;
 }
 
 .circle {
-    right: 0;
-    bottom: 0;
     width: 200px;
     height: 200px;
     border-radius: 50%;
     background-color: tomato;
 }
 
+/* Positions of Rectangle */
+.r-p-1 { top: 0; left: 0; }
+
+.r-p-2 { left: 0; bottom: 0; }
+
+.r-p-3 { right: 0; bottom: 0; }
+
+/* Positions of Square */
+.s-p-1 { left: 0; bottom: 0; }
+
+.s-p-2 { right: 0; bottom: 0; }
+
+.s-p-3 { top: 0; left: 0; }
+
+/* Positions of Circle */
+.c-p-1 { right: 0; bottom: 0; }
+
+.c-p-2 { top: 0; left: 0; }
+
+.c-p-3 { left: 0; bottom: 0; }
+
 .btn {
+    z-index: 2;
     cursor: pointer;
     font-size: 14px;
     padding: 12px 16px;
